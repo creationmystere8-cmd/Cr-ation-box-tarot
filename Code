@@ -1,0 +1,203 @@
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRÉATION - Ne devinez plus votre avenir. Créez-le.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stardust-container"></div> <!-- Conteneur pour l'effet de poussière d'étoiles -->
+
+    <main>
+        <!-- A. Hero Header (Accroche) -->
+        <section id="hero-header" class="hero-header section-padding">
+            <div class="video-background">
+                <video autoplay muted loop playsinline src="assets/video-box-opening.mp4">
+                    Votre navigateur ne supporte pas les vidéos HTML5.
+                </video>
+            </div>
+            <div class="hero-content content-container">
+                <h1>Ne devinez plus votre avenir. Créez-le.</h1>
+                <p class="subtitle">La première Box d'apprentissage des arts divinatoires. Simple. Structurée. Sans charlatanisme.</p>
+                <div class="cta-buttons">
+                    <a href="#offre-box" class="cta-button primary">COMMENCER MON ÉVEIL</a>
+                    <a href="#jeu-virtuel" class="cta-button secondary">TIRER UNE CARTE GRATUITE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- B. Section "Preuve du Concept" (Zoom sur une carte) -->
+        <section id="proof-concept" class="section-padding">
+            <div class="content-container text-center">
+                <h2 class="section-title">Fini le par cœur. Fini le flou.</h2>
+                <p class="section-description">Tout est écrit sur la carte. Vous savez lire ? Vous savez tirer les cartes.</p>
+                <div class="card-magnifier-container glow-effect">
+                    <img src="assets/card-empress.png" alt="Carte de L'Impératrice" id="empress-card" class="card-image">
+                    <div class="magnifier-loupe" id="magnifier-loupe"></div>
+                    <div class="card-details" id="card-details">
+                        <p class="detail-label">MOT-CLÉ POSITIF</p>
+                        <p class="detail-value positive">Créativité, Abondance, Fertilité, Maternité, Prospérité</p>
+                        <p class="detail-label">MOT-CLÉ NÉGATIF</p>
+                        <p class="detail-value negative">Stagnation, Inaction, Dépendance, Stérilité, Doute</p>
+                    </div>
+                </div>
+                <p class="explanation-text">Survolez la carte pour révéler ses secrets.</p>
+            </div>
+        </section>
+
+        <!-- C. Jeu Virtuel (Appât) -->
+        <section id="jeu-virtuel" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Testez la magie maintenant.</h2>
+                <p class="section-description">Un aperçu de la clarté que vous apportera la Box CRÉATION.</p>
+                <div class="virtual-game-module glow-effect">
+                    <div class="card-deck">
+                        <img src="assets/card-back.png" alt="Dos de carte" class="card-back" id="game-card">
+                    </div>
+                    <p id="game-result" class="game-result hidden"></p>
+                    <button id="draw-card-btn" class="cta-button primary">TIRER MA CARTE DU JOUR</button>
+                    <p class="game-call-to-action hidden" id="game-cta-message">
+                        Vous avez aimé cette clarté ? Recevez ce jeu chez vous le mois prochain.
+                        <a href="#offre-box" class="cta-button small-button">Découvrir les offres</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- D. Offre Box (Abonnement) -->
+        <section id="offre-box" class="section-padding">
+            <div class="content-container">
+                <h2 class="section-title text-center">Nos Offres d'Abonnement</h2>
+                <p class="section-description text-center">Choisissez votre chemin vers l'éveil.</p>
+                <div class="pricing-table">
+                    <div class="pricing-plan glow-effect">
+                        <h3>Découverte</h3>
+                        <p class="duration">1 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-discovery.png" alt="Box Découverte" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Accès au Tarot de la Création (bases)</li>
+                            <li>Guide d'initiation complet</li>
+                            <li>Accès à la communauté en ligne</li>
+                        </ul>
+                        <span class="price">39€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan popular glow-effect">
+                        <span class="ribbon">Populaire</span>
+                        <h3>Initié</h3>
+                        <p class="duration">3 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-initiate.png" alt="Box Initié" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Découverte</li>
+                            <li>Module "Le Pendule" (connexion)</li>
+                            <li>Un accessoire surprise chaque mois</li>
+                            <li>Économisez 10%</li>
+                        </ul>
+                        <span class="price">35€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan glow-effect">
+                        <h3>Maître</h3>
+                        <p class="duration">6 mois + Cadeau bonus</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-master.png" alt="Box Maître" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Initié</li>
+                            <li>Module "Les Cristaux" (énergie)</li>
+                            <li>Cadeau de bienvenue exclusif</li>
+                            <li>Économisez 15%</li>
+                        </ul>
+                        <span class="price">33€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- E. Méthode Pédagogique (Parcours) -->
+        <section id="pedagogie" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Une école de magie à domicile. Pas à pas.</h2>
+                <p class="section-description">Votre parcours structuré pour maîtriser les arts divinatoires.</p>
+                <div class="timeline">
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">1</div>
+                        <div class="timeline-content">
+                            <h3>Mois 1 : Le Tarot de la Création</h3>
+                            <p>(Bases & Intuition)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">2</div>
+                        <div class="timeline-content">
+                            <h3>Mois 2 : Le Pendule</h3>
+                            <p>(Connexion au corps)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">3</div>
+                        <div class="timeline-content">
+                            <h3>Mois 3 : Les Cristaux</h3>
+                            <p>(Énergie & Protection)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-end glow-effect">
+                        <div class="timeline-icon">...</div>
+                        <div class="timeline-content">
+                            <h3>Et bien plus encore !</h3>
+                            <p>Chaque mois, de nouvelles découvertes pour votre développement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky button for mobile -->
+    <a href="#offre-box" id="mobile-subscribe-btn" class="cta-button sticky-button hidden">S'abonner maintenant</a>
+
+    <!-- F. Pied de page (Footer) -->
+    <footer class="footer">
+        <div class="content-container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo-creation.png" alt="Logo CRÉATION" class="footer-logo">
+                <p>&copy; 2026 CRÉATION. Tous droits réservés.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#">Mon Compte</a>
+                <a href="#">CGV</a>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <p>Suivez-nous :</p>
+                <a href="https://instagram.com/creation" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <!-- Ajoutez d'autres liens sociaux si nécessaire -->
+            </div>
+            <div class="newsletter-signup">
+                <p class="newsletter-title">Reçois ta météo énergétique chaque lundi.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ton email..." aria-label="Adresse email pour la newsletter">
+                    <button type="submit" class="cta-button small-button">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
