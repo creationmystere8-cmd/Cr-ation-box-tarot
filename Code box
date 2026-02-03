@@ -1,0 +1,2829 @@
+
+Afficher le texte des messages précédents
+Voici le code HTML, CSS et JavaScript pour le site web "CRÉATION", conçu avec une esthétique "Dark Mode Luxury" immersive et moderne, rappelant un temple.
+Assurez-vous de créer un dossier assets/ à la racine de votre projet et d'y placer les fichiers suivants (vous devrez les créer ou utiliser des placeholders) :
+• 
+ assets/video-box-opening.mp4 
+• 
+ assets/card-empress.png 
+• 
+ assets/card-back.png (pour le jeu virtuel)
+• 
+ assets/logo-creation.png 
+• 
+ assets/box-discovery.png 
+• 
+ assets/box-initiate.png 
+• 
+ assets/box-master.png 
+ index.html 
+html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRÉATION - Ne devinez plus votre avenir. Créez-le.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stardust-container"></div> <!-- Conteneur pour l'effet de poussière d'étoiles -->
+
+    <main>
+        <!-- A. Hero Header (Accroche) -->
+        <section id="hero-header" class="hero-header section-padding">
+            <div class="video-background">
+                <video autoplay muted loop playsinline src="assets/video-box-opening.mp4">
+                    Votre navigateur ne supporte pas les vidéos HTML5.
+                </video>
+            </div>
+            <div class="hero-content content-container">
+                <h1>Ne devinez plus votre avenir. Créez-le.</h1>
+                <p class="subtitle">La première Box d'apprentissage des arts divinatoires. Simple. Structurée. Sans charlatanisme.</p>
+                <div class="cta-buttons">
+                    <a href="#offre-box" class="cta-button primary">COMMENCER MON ÉVEIL</a>
+                    <a href="#jeu-virtuel" class="cta-button secondary">TIRER UNE CARTE GRATUITE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- B. Section "Preuve du Concept" (Zoom sur une carte) -->
+        <section id="proof-concept" class="section-padding">
+            <div class="content-container text-center">
+                <h2 class="section-title">Fini le par cœur. Fini le flou.</h2>
+                <p class="section-description">Tout est écrit sur la carte. Vous savez lire ? Vous savez tirer les cartes.</p>
+                <div class="card-magnifier-container glow-effect">
+                    <img src="assets/card-empress.png" alt="Carte de L'Impératrice" id="empress-card" class="card-image">
+                    <div class="magnifier-loupe" id="magnifier-loupe"></div>
+                    <div class="card-details" id="card-details">
+                        <p class="detail-label">MOT-CLÉ POSITIF</p>
+                        <p class="detail-value positive">Créativité, Abondance, Fertilité, Maternité, Prospérité</p>
+                        <p class="detail-label">MOT-CLÉ NÉGATIF</p>
+                        <p class="detail-value negative">Stagnation, Inaction, Dépendance, Stérilité, Doute</p>
+                    </div>
+                </div>
+                <p class="explanation-text">Survolez la carte pour révéler ses secrets.</p>
+            </div>
+        </section>
+
+        <!-- C. Jeu Virtuel (Appât) -->
+        <section id="jeu-virtuel" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Testez la magie maintenant.</h2>
+                <p class="section-description">Un aperçu de la clarté que vous apportera la Box CRÉATION.</p>
+                <div class="virtual-game-module glow-effect">
+                    <div class="card-deck">
+                        <img src="assets/card-back.png" alt="Dos de carte" class="card-back" id="game-card">
+                    </div>
+                    <p id="game-result" class="game-result hidden"></p>
+                    <button id="draw-card-btn" class="cta-button primary">TIRER MA CARTE DU JOUR</button>
+                    <p class="game-call-to-action hidden" id="game-cta-message">
+                        Vous avez aimé cette clarté ? Recevez ce jeu chez vous le mois prochain.
+                        <a href="#offre-box" class="cta-button small-button">Découvrir les offres</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- D. Offre Box (Abonnement) -->
+        <section id="offre-box" class="section-padding">
+            <div class="content-container">
+                <h2 class="section-title text-center">Nos Offres d'Abonnement</h2>
+                <p class="section-description text-center">Choisissez votre chemin vers l'éveil.</p>
+                <div class="pricing-table">
+                    <div class="pricing-plan glow-effect">
+                        <h3>Découverte</h3>
+                        <p class="duration">1 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-discovery.png" alt="Box Découverte" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Accès au Tarot de la Création (bases)</li>
+                            <li>Guide d'initiation complet</li>
+                            <li>Accès à la communauté en ligne</li>
+                        </ul>
+                        <span class="price">39€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan popular glow-effect">
+                        <span class="ribbon">Populaire</span>
+                        <h3>Initié</h3>
+                        <p class="duration">3 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-initiate.png" alt="Box Initié" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Découverte</li>
+                            <li>Module "Le Pendule" (connexion)</li>
+                            <li>Un accessoire surprise chaque mois</li>
+                            <li>Économisez 10%</li>
+                        </ul>
+                        <span class="price">35€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan glow-effect">
+                        <h3>Maître</h3>
+                        <p class="duration">6 mois + Cadeau bonus</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-master.png" alt="Box Maître" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Initié</li>
+                            <li>Module "Les Cristaux" (énergie)</li>
+                            <li>Cadeau de bienvenue exclusif</li>
+                            <li>Économisez 15%</li>
+                        </ul>
+                        <span class="price">33€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- E. Méthode Pédagogique (Parcours) -->
+        <section id="pedagogie" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Une école de magie à domicile. Pas à pas.</h2>
+                <p class="section-description">Votre parcours structuré pour maîtriser les arts divinatoires.</p>
+                <div class="timeline">
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">1</div>
+                        <div class="timeline-content">
+                            <h3>Mois 1 : Le Tarot de la Création</h3>
+                            <p>(Bases & Intuition)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">2</div>
+                        <div class="timeline-content">
+                            <h3>Mois 2 : Le Pendule</h3>
+                            <p>(Connexion au corps)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">3</div>
+                        <div class="timeline-content">
+                            <h3>Mois 3 : Les Cristaux</h3>
+                            <p>(Énergie & Protection)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-end glow-effect">
+                        <div class="timeline-icon">...</div>
+                        <div class="timeline-content">
+                            <h3>Et bien plus encore !</h3>
+                            <p>Chaque mois, de nouvelles découvertes pour votre développement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky button for mobile -->
+    <a href="#offre-box" id="mobile-subscribe-btn" class="cta-button sticky-button hidden">S'abonner maintenant</a>
+
+    <!-- F. Pied de page (Footer) -->
+    <footer class="footer">
+        <div class="content-container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo-creation.png" alt="Logo CRÉATION" class="footer-logo">
+                <p>&copy; 2026 CRÉATION. Tous droits réservés.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#">Mon Compte</a>
+                <a href="#">CGV</a>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <p>Suivez-nous :</p>
+                <a href="https://instagram.com/creation" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <!-- Ajoutez d'autres liens sociaux si nécessaire -->
+            </div>
+            <div class="newsletter-signup">
+                <p class="newsletter-title">Reçois ta météo énergétique chaque lundi.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ton email..." aria-label="Adresse email pour la newsletter">
+                    <button type="submit" class="cta-button small-button">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+ style.css 
+css
+/* Variables CSS */
+:root {
+    --bg-dark-deep: #121212;
+    --bg-cosmic-purple: #2E1A47;
+    --accent-gold: #D4AF37;
+    --text-light: #F8F9FA;
+    --text-dark-contrast: #e0e0e0; /* Slightly darker than light for readability on some backgrounds */
+    --font-title: 'Cinzel', serif;
+    --font-body: 'Montserrat', sans-serif;
+    --glow-color: var(--accent-gold);
+}
+
+/* Global Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-light);
+    background-color: var(--bg-dark-deep);
+    line-height: 1.6;
+    overflow-x: hidden; /* Prevent horizontal scroll from stardust */
+    position: relative; /* Needed for parallax background */
+}
+
+/* Stardust Container - for JS controlled particles */
+.stardust-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1; /* Behind other content */
+    background: radial-gradient(circle at top left, rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+                radial-gradient(circle at bottom right, rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+                radial-gradient(circle at 30% 70%, rgba(212, 175, 55, 0.07) 1.5px, transparent 1.5px);
+    background-size: 800px 800px, 1200px 1200px, 600px 600px;
+    animation: stardust-move 300s linear infinite; /* Slow movement */
+}
+
+@keyframes stardust-move {
+    from { background-position: 0 0; }
+    to { background-position: 10000px 10000px; }
+}
+
+
+/* Typography */
+h1, h2, h3 {
+    font-family: var(--font-title);
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    letter-spacing: 0.1em;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+h3 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+}
+
+p {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--accent-gold);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--text-light);
+}
+
+/* Layout & Sections */
+.content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 80px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.dark-bg-alt {
+    background-color: var(--bg-cosmic-purple);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.section-description {
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: var(--text-dark-contrast);
+}
+
+/* Glow Effect */
+.glow-effect {
+    box-shadow: 0 0 15px 5px rgba(212, 175, 55, 0.2), 0 0 25px 10px rgba(212, 175, 55, 0.1);
+    transition: all 0.3s ease;
+}
+
+.glow-effect:hover {
+    box-shadow: 0 0 25px 8px rgba(212, 175, 55, 0.4), 0 0 40px 15px rgba(212, 175, 55, 0.2);
+}
+
+/* CTA Buttons */
+.cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.05em;
+    border: 2px solid var(--accent-gold);
+}
+
+.cta-button.primary {
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+.cta-button.primary:hover {
+    background-color: var(--text-light);
+    color: var(--bg-dark-deep);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.8);
+    transform: translateY(-2px);
+}
+
+.cta-button.secondary {
+    background-color: transparent;
+    color: var(--accent-gold);
+    border: 2px solid var(--accent-gold);
+}
+
+.cta-button.secondary:hover {
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+    transform: translateY(-2px);
+}
+
+.cta-buttons {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cta-button.small-button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+
+/* Hero Header */
+.hero-header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.video-background video {
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover; /* Ensures video covers the entire area */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.4); /* Overlay for readability */
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 900px;
+}
+
+.hero-content .subtitle {
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--text-dark-contrast);
+    margin-top: 1rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Preuve du Concept */
+#proof-concept {
+    background-color: var(--bg-dark-deep);
+}
+
+.card-magnifier-container {
+    position: relative;
+    display: inline-block; /* To contain the image and loupe */
+    margin: 4rem auto;
+    border: 3px solid var(--accent-gold);
+    border-radius: 10px;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    overflow: hidden; /* Hide parts of loupe outside */
+}
+
+.card-image {
+    max-width: 350px; /* Adjust as needed */
+    height: auto;
+    display: block; /* Remove extra space below image */
+    border-radius: 5px;
+}
+
+.magnifier-loupe {
+    position: absolute;
+    border: 2px solid var(--accent-gold);
+    border-radius: 50%;
+    width: 150px; /* Size of the loupe */
+    height: 150px;
+    cursor: none;
+    pointer-events: none; /* Allows mouse events to pass through to the card */
+    background-color: rgba(212, 175, 55, 0.1);
+    transform: scale(0.9);
+    opacity: 0;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 0 20px 5px rgba(212, 175, 55, 0.4);
+}
+
+.card-magnifier-container:hover .magnifier-loupe {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.card-details {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 1px solid var(--accent-gold);
+    border-radius: 8px;
+    padding: 15px 20px;
+    min-width: 80%;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    z-index: 10;
+}
+
+.card-magnifier-container:hover .card-details {
+    opacity: 1;
+    visibility: visible;
+}
+
+.card-details .detail-label {
+    font-family: var(--font-title);
+    font-size: 0.9rem;
+    color: var(--accent-gold);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.card-details .detail-value {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: var(--text-dark-contrast);
+}
+.card-details .detail-value.positive { color: #8bc34a; /* Greenish for positive */ }
+.card-details .detail-value.negative { color: #f44336; /* Reddish for negative */ }
+
+.explanation-text {
+    font-size: 1rem;
+    margin-top: 1rem;
+    color: rgba(248, 249, 250, 0.7);
+}
+
+/* Jeu Virtuel */
+.virtual-game-module {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 40px;
+    margin: 4rem auto;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--accent-gold);
+    position: relative;
+}
+
+.card-deck {
+    width: 200px;
+    height: 300px;
+    perspective: 1000px;
+    margin-bottom: 2rem;
+}
+
+.card-back {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.8s ease-in-out;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    border: 2px solid var(--accent-gold);
+}
+
+.card-back.flipped {
+    transform: rotateY(180deg);
+}
+
+.game-result {
+    font-size: 1.5rem;
+    font-family: var(--font-title);
+    color: var(--text-light);
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    min-height: 50px;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.game-call-to-action {
+    font-size: 1.1rem;
+    color: var(--text-dark-contrast);
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Offre Box */
+.pricing-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 4rem;
+}
+
+.pricing-plan {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--accent-gold);
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pricing-plan h3 {
+    margin-top: 0;
+    color: var(--accent-gold);
+    font-size: 2rem;
+}
+
+.pricing-plan .duration {
+    font-size: 1.1rem;
+    color: var(--text-dark-contrast);
+    margin-bottom: 1rem;
+}
+
+.box-image-container {
+    width: 100%;
+    height: 200px; /* Fixed height for consistent image display */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    overflow: hidden; /* Hide parts of images if they exceed */
+}
+
+.box-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Ensure image fits without cropping */
+    border-radius: 5px;
+}
+
+.features-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 2rem;
+    flex-grow: 1; /* Pushes button to bottom */
+}
+
+.features-list li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: var(--text-dark-contrast);
+    position: relative;
+    padding-left: 25px;
+}
+
+.features-list li::before {
+    content: '★'; /* Star icon */
+    color: var(--accent-gold);
+    position: absolute;
+    left: 0;
+    font-size: 0.9em;
+    line-height: 1;
+}
+
+.pricing-plan .price {
+    font-family: var(--font-title);
+    font-size: 2.2rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+.pricing-plan .cta-button {
+    width: 80%;
+    margin-top: auto; /* Pushes button to the bottom */
+}
+
+.ribbon {
+    position: absolute;
+    top: 20px;
+    right: -10px;
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    padding: 5px 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transform: rotate(45deg);
+    transform-origin: 100% 0%;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+/* Méthode Pédagogique */
+.timeline {
+    position: relative;
+    padding: 50px 0;
+    margin-top: 4rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background-color: var(--accent-gold);
+    transform: translateX(-50%);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--accent-gold);
+    border-radius: 10px;
+    padding: 20px 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+
+.timeline-item:nth-child(even) {
+    flex-direction: row-reverse; /* Alternate sides for items */
+}
+
+.timeline-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--accent-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-title);
+    font-size: 1.8rem;
+    color: var(--bg-dark-deep);
+    z-index: 2;
+    flex-shrink: 0;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.7);
+    margin: 0 20px; /* Space between icon and content */
+}
+
+.timeline-item:nth-child(odd) .timeline-icon { margin-left: -50px; } /* Pull left for odd items */
+.timeline-item:nth-child(even) .timeline-icon { margin-right: -50px; } /* Pull right for even items */
+
+.timeline-content {
+    text-align: left;
+    flex-grow: 1;
+}
+
+.timeline-content h3 {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: var(--accent-gold);
+}
+
+.timeline-content p {
+    font-size: 1rem;
+    color: var(--text-dark-contrast);
+    margin-bottom: 0;
+}
+
+.timeline-end .timeline-icon {
+    font-size: 2.2rem;
+    padding-bottom: 5px; /* Adjust for "..." */
+}
+
+/* Footer */
+.footer {
+    background-color: var(--bg-dark-deep);
+    color: var(--text-dark-contrast);
+    padding: 60px 0 30px;
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    align-items: start;
+    text-align: left;
+}
+
+.footer-brand {
+    text-align: center;
+}
+
+.footer-logo {
+    max-width: 150px;
+    margin-bottom: 20px;
+}
+
+.footer-nav, .footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-nav a, .footer-social a {
+    color: var(--text-dark-contrast);
+    font-size: 1rem;
+}
+
+.footer-nav a:hover, .footer-social a:hover {
+    color: var(--accent-gold);
+}
+
+.newsletter-signup {
+    text-align: center;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.newsletter-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--text-light);
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid var(--accent-gold);
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--text-light);
+    font-family: var(--font-body);
+}
+
+.newsletter-form input::placeholder {
+    color: rgba(248, 249, 250, 0.6);
+}
+
+.newsletter-form button {
+    white-space: nowrap;
+    border: none;
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.newsletter-form button:hover {
+    background-color: var(--text-light);
+    color: var(--bg-dark-deep);
+}
+
+/* Sticky Mobile Button */
+.sticky-button {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 40px); /* Full width minus padding */
+    max-width: 400px;
+    z-index: 1000;
+    padding: 15px 20px;
+    font-size: 1.2rem;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.7);
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1024px) {
+    h1 { font-size: 2.8rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.5rem; }
+
+    .hero-content {
+        padding: 30px;
+    }
+
+    .pricing-table {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .timeline-item {
+        max-width: 90%;
+        padding: 15px 20px;
+        margin-bottom: 40px;
+    }
+    .timeline::before {
+        left: 20px; /* Move timeline line to left for smaller screens */
+        transform: translateX(0);
+    }
+    .timeline-item, .timeline-item:nth-child(even) {
+        flex-direction: row; /* All items aligned left */
+        margin-left: 20px; /* Align with line */
+        text-align: left;
+    }
+    .timeline-item .timeline-icon {
+        margin: 0 20px 0 -50px; /* Adjust icon position */
+    }
+    .timeline-item:nth-child(even) .timeline-icon {
+         margin: 0 20px 0 -50px;
+    }
+    .timeline-content {
+        text-align: left;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-nav, .footer-social, .newsletter-signup {
+        align-items: center;
+    }
+    .footer-brand {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.8rem; }
+    p { font-size: 1rem; }
+    .section-description { font-size: 1.05rem; }
+
+    .cta-button {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+    .cta-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+    .hero-content .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .card-magnifier-container {
+        max-width: 90%;
+        margin: 3rem auto;
+    }
+    .card-image {
+        max-width: 280px;
+    }
+    .magnifier-loupe {
+        width: 120px;
+        height: 120px;
+    }
+    .card-details {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    .card-details .detail-label {
+        font-size: 0.8rem;
+    }
+    .card-details .detail-value {
+        font-size: 0.9rem;
+    }
+
+    .virtual-game-module {
+        padding: 30px;
+        max-width: 90%;
+    }
+    .card-deck {
+        width: 180px;
+        height: 270px;
+    }
+    .game-result {
+        font-size: 1.3rem;
+    }
+
+    .pricing-plan {
+        padding: 25px;
+    }
+    .pricing-plan h3 {
+        font-size: 1.8rem;
+    }
+    .pricing-plan .price {
+        font-size: 2rem;
+    }
+
+    .timeline-item {
+        max-width: 100%;
+        padding: 15px;
+    }
+    .timeline-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+        margin: 0 15px 0 -40px; /* Adjust for smaller icon */
+    }
+    .timeline-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .footer-grid {
+        padding: 0 15px;
+    }
+    .footer-nav a, .footer-social a {
+        font-size: 0.9rem;
+    }
+    .newsletter-form {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .newsletter-form input, .newsletter-form button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.6rem; }
+    h3 { font-size: 1.3rem; }
+    .hero-content .subtitle { font-size: 1rem; }
+
+    .cta-button {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+
+    .card-image {
+        max-width: 250px;
+    }
+
+    .magnifier-loupe {
+        width: 100px;
+        height: 100px;
+    }
+
+    .sticky-button {
+        font-size: 1.1rem;
+        padding: 12px 15px;
+    }
+}
+
+ script.js 
+javascript
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Effet de poussière d'étoiles avec parallaxe (simple via CSS background-position)
+    // Le stardust est majoritairement géré par le CSS. Ce JS pourrait l'améliorer avec un parallaxe plus dynamique
+    const stardustContainer = document.querySelector('.stardust-container');
+    if (stardustContainer) {
+        window.addEventListener('scroll', () => {
+            // Un effet simple de parallax sur le background global du conteneur stardust
+            // Plus le défilement est important, plus la position du background change lentement
+            const scrollPosition = window.scrollY;
+            stardustContainer.style.backgroundPositionY = -scrollPosition * 0.1 + 'px';
+            stardustContainer.style.backgroundPositionX = -scrollPosition * 0.05 + 'px';
+        });
+    }
+
+    // 2. Interactivité de la loupe dans la section "Preuve du Concept"
+    const empressCard = document.getElementById('empress-card');
+    const magnifierLoupe = document.getElementById('magnifier-loupe');
+    const cardDetails = document.getElementById('card-details');
+
+    if (empressCard && magnifierLoupe && cardDetails) {
+        empressCard.addEventListener('mouseenter', () => {
+            magnifierLoupe.style.opacity = '1';
+            magnifierLoupe.style.transform = 'scale(1)';
+            cardDetails.style.opacity = '1';
+            cardDetails.style.visibility = 'visible';
+        });
+
+        empressCard.addEventListener('mousemove', (e) => {
+            // Positionne la loupe au centre du curseur
+            let x = e.clientX - empressCard.getBoundingClientRect().left;
+            let y = e.clientY - empressCard.getBoundingClientRect().top;
+
+            magnifierLoupe.style.left = x + 'px';
+            magnifierLoupe.style.top = y + 'px';
+
+            // Pour simuler le "zoom" réel dans la loupe, on aurait besoin de l'image de la carte
+            // comme background de la loupe, et de la déplacer en sens inverse du curseur
+            // Exemple simple:
+            // let bgPosX = -x * 0.5 + (magnifierLoupe.offsetWidth / 2); // Ajustez le facteur de zoom
+            // let bgPosY = -y * 0.5 + (magnifierLoupe.offsetHeight / 2);
+            // magnifierLoupe.style.backgroundPosition = `${bgPosX}px ${bgPosY}px`;
+            // magnifierLoupe.style.backgroundImage = `url(${empressCard.src})`;
+            // magnifierLoupe.style.backgroundSize = `${empressCard.offsetWidth * 1.5}px ${empressCard.offsetHeight * 1.5}px`;
+        });
+
+        empressCard.addEventListener('mouseleave', () => {
+            magnifierLoupe.style.opacity = '0';
+            magnifierLoupe.style.transform = 'scale(0.9)';
+            cardDetails.style.opacity = '0';
+            cardDetails.style.visibility = 'hidden';
+        });
+    }
+
+    // 3. Simulation du jeu virtuel de tirage de carte
+    const gameCard = document.getElementById('game-card');
+    const drawCardBtn = document.getElementById('draw-card-btn');
+    const gameResult = document.getElementById('game-result');
+    const gameCtaMessage = document.getElementById('game-cta-message');
+
+    if (gameCard && drawCardBtn && gameResult && gameCtaMessage) {
+        const cardReadings = [
+            "Une opportunité inattendue se présentera bientôt. Soyez attentif.",
+            "L'heure est à la réflexion intérieure. Trouvez votre clarté.",
+            "Une période de croissance personnelle est à l'horizon. Accueillez le changement.",
+            "La collaboration vous apportera le succès. Tendez la main.",
+            "N'ayez pas peur de prendre des risques calculés. Votre audace sera récompensée.",
+            "L'équilibre est la clé. Trouvez l'harmonie dans votre vie.",
+            "Libérez-vous de ce qui ne vous sert plus. Un nouveau départ vous attend.",
+            "Votre intuition est forte. Fiez-vous à votre voix intérieure.",
+            "Célébrez vos petites victoires. Elles mènent aux grandes réussites."
+        ];
+
+        drawCardBtn.addEventListener('click', () => {
+            if (gameCard.classList.contains('flipped')) {
+                // Reset card if already flipped
+                gameCard.classList.remove('flipped');
+                gameResult.classList.add('hidden');
+                gameCtaMessage.classList.add('hidden');
+                drawCardBtn.textContent = 'TIRER MA CARTE DU JOUR';
+                // Small delay to allow reset to be visible before re-flip if clicked quickly
+                setTimeout(() => {
+                    drawCardBtn.disabled = false;
+                }, 500);
+                return;
+            }
+
+            drawCardBtn.disabled = true;
+            gameCard.classList.add('flipped');
+            gameResult.classList.add('hidden'); // Ensure it's hidden before showing new result
+            gameCtaMessage.classList.add('hidden');
+
+            setTimeout(() => {
+                const randomIndex = Math.floor(Math.random() * cardReadings.length);
+                gameResult.textContent = cardReadings[randomIndex];
+                gameResult.classList.remove('hidden');
+                gameCtaMessage.classList.remove('hidden');
+                // Potential: change gameCard.src to a random "drawn" card image
+                // gameCard.src = `assets/drawn-card-${randomIndex + 1}.png`;
+                drawCardBtn.textContent = 'TIRER UNE AUTRE CARTE';
+                drawCardBtn.disabled = false;
+            }, 800); // Durée de l'animation de flip
+        });
+    }
+
+    // 4. Bouton "sticky" pour mobile
+    const mobileSubscribeBtn = document.getElementById('mobile-subscribe-btn');
+    const heroHeader = document.getElementById('hero-header');
+
+    if (mobileSubscribeBtn && heroHeader) {
+        const heroHeight = heroHeader.offsetHeight;
+
+        const checkStickyButton = () => {
+            if (window.innerWidth <= 768) { // Activer seulement sur mobile (définition CSS)
+                if (window.scrollY > heroHeight / 2) { // Apparaît après avoir scrollé un peu la section hero
+                    mobileSubscribeBtn.classList.remove('hidden');
+                } else {
+                    mobileSubscribeBtn.classList.add('hidden');
+                }
+            } else {
+                mobileSubscribeBtn.classList.add('hidden'); // Cacher sur desktop
+            }
+        };
+
+        window.addEventListener('scroll', checkStickyButton);
+        window.addEventListener('resize', checkStickyButton); // Gérer les changements de taille d'écran
+        checkStickyButton(); // Appel initial au chargement
+    }
+
+    // Placeholder for more complex 3D game if needed
+    console.log("Pour un jeu 3D simulé plus complexe, une bibliothèque comme Three.js ou Babylon.js serait nécessaire.");
+});Voici le code HTML, CSS et JavaScript pour le site web "CRÉATION", conçu avec une esthétique "Dark Mode Luxury" immersive et moderne, rappelant un temple.
+Assurez-vous de créer un dossier assets/ à la racine de votre projet et d'y placer les fichiers suivants (vous devrez les créer ou utiliser des placeholders) :
+• 
+ assets/video-box-opening.mp4 
+• 
+ assets/card-empress.png 
+• 
+ assets/card-back.png (pour le jeu virtuel)
+• 
+ assets/logo-creation.png 
+• 
+ assets/box-discovery.png 
+• 
+ assets/box-initiate.png 
+• 
+ assets/box-master.png 
+ index.html 
+html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRÉATION - Ne devinez plus votre avenir. Créez-le.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stardust-container"></div> <!-- Conteneur pour l'effet de poussière d'étoiles -->
+
+    <main>
+        <!-- A. Hero Header (Accroche) -->
+        <section id="hero-header" class="hero-header section-padding">
+            <div class="video-background">
+                <video autoplay muted loop playsinline src="assets/video-box-opening.mp4">
+                    Votre navigateur ne supporte pas les vidéos HTML5.
+                </video>
+            </div>
+            <div class="hero-content content-container">
+                <h1>Ne devinez plus votre avenir. Créez-le.</h1>
+                <p class="subtitle">La première Box d'apprentissage des arts divinatoires. Simple. Structurée. Sans charlatanisme.</p>
+                <div class="cta-buttons">
+                    <a href="#offre-box" class="cta-button primary">COMMENCER MON ÉVEIL</a>
+                    <a href="#jeu-virtuel" class="cta-button secondary">TIRER UNE CARTE GRATUITE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- B. Section "Preuve du Concept" (Zoom sur une carte) -->
+        <section id="proof-concept" class="section-padding">
+            <div class="content-container text-center">
+                <h2 class="section-title">Fini le par cœur. Fini le flou.</h2>
+                <p class="section-description">Tout est écrit sur la carte. Vous savez lire ? Vous savez tirer les cartes.</p>
+                <div class="card-magnifier-container glow-effect">
+                    <img src="assets/card-empress.png" alt="Carte de L'Impératrice" id="empress-card" class="card-image">
+                    <div class="magnifier-loupe" id="magnifier-loupe"></div>
+                    <div class="card-details" id="card-details">
+                        <p class="detail-label">MOT-CLÉ POSITIF</p>
+                        <p class="detail-value positive">Créativité, Abondance, Fertilité, Maternité, Prospérité</p>
+                        <p class="detail-label">MOT-CLÉ NÉGATIF</p>
+                        <p class="detail-value negative">Stagnation, Inaction, Dépendance, Stérilité, Doute</p>
+                    </div>
+                </div>
+                <p class="explanation-text">Survolez la carte pour révéler ses secrets.</p>
+            </div>
+        </section>
+
+        <!-- C. Jeu Virtuel (Appât) -->
+        <section id="jeu-virtuel" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Testez la magie maintenant.</h2>
+                <p class="section-description">Un aperçu de la clarté que vous apportera la Box CRÉATION.</p>
+                <div class="virtual-game-module glow-effect">
+                    <div class="card-deck">
+                        <img src="assets/card-back.png" alt="Dos de carte" class="card-back" id="game-card">
+                    </div>
+                    <p id="game-result" class="game-result hidden"></p>
+                    <button id="draw-card-btn" class="cta-button primary">TIRER MA CARTE DU JOUR</button>
+                    <p class="game-call-to-action hidden" id="game-cta-message">
+                        Vous avez aimé cette clarté ? Recevez ce jeu chez vous le mois prochain.
+                        <a href="#offre-box" class="cta-button small-button">Découvrir les offres</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- D. Offre Box (Abonnement) -->
+        <section id="offre-box" class="section-padding">
+            <div class="content-container">
+                <h2 class="section-title text-center">Nos Offres d'Abonnement</h2>
+                <p class="section-description text-center">Choisissez votre chemin vers l'éveil.</p>
+                <div class="pricing-table">
+                    <div class="pricing-plan glow-effect">
+                        <h3>Découverte</h3>
+                        <p class="duration">1 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-discovery.png" alt="Box Découverte" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Accès au Tarot de la Création (bases)</li>
+                            <li>Guide d'initiation complet</li>
+                            <li>Accès à la communauté en ligne</li>
+                        </ul>
+                        <span class="price">39€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan popular glow-effect">
+                        <span class="ribbon">Populaire</span>
+                        <h3>Initié</h3>
+                        <p class="duration">3 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-initiate.png" alt="Box Initié" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Découverte</li>
+                            <li>Module "Le Pendule" (connexion)</li>
+                            <li>Un accessoire surprise chaque mois</li>
+                            <li>Économisez 10%</li>
+                        </ul>
+                        <span class="price">35€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan glow-effect">
+                        <h3>Maître</h3>
+                        <p class="duration">6 mois + Cadeau bonus</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-master.png" alt="Box Maître" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Initié</li>
+                            <li>Module "Les Cristaux" (énergie)</li>
+                            <li>Cadeau de bienvenue exclusif</li>
+                            <li>Économisez 15%</li>
+                        </ul>
+                        <span class="price">33€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- E. Méthode Pédagogique (Parcours) -->
+        <section id="pedagogie" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Une école de magie à domicile. Pas à pas.</h2>
+                <p class="section-description">Votre parcours structuré pour maîtriser les arts divinatoires.</p>
+                <div class="timeline">
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">1</div>
+                        <div class="timeline-content">
+                            <h3>Mois 1 : Le Tarot de la Création</h3>
+                            <p>(Bases & Intuition)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">2</div>
+                        <div class="timeline-content">
+                            <h3>Mois 2 : Le Pendule</h3>
+                            <p>(Connexion au corps)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">3</div>
+                        <div class="timeline-content">
+                            <h3>Mois 3 : Les Cristaux</h3>
+                            <p>(Énergie & Protection)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-end glow-effect">
+                        <div class="timeline-icon">...</div>
+                        <div class="timeline-content">
+                            <h3>Et bien plus encore !</h3>
+                            <p>Chaque mois, de nouvelles découvertes pour votre développement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky button for mobile -->
+    <a href="#offre-box" id="mobile-subscribe-btn" class="cta-button sticky-button hidden">S'abonner maintenant</a>
+
+    <!-- F. Pied de page (Footer) -->
+    <footer class="footer">
+        <div class="content-container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo-creation.png" alt="Logo CRÉATION" class="footer-logo">
+                <p>&copy; 2026 CRÉATION. Tous droits réservés.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#">Mon Compte</a>
+                <a href="#">CGV</a>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <p>Suivez-nous :</p>
+                <a href="https://instagram.com/creation" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <!-- Ajoutez d'autres liens sociaux si nécessaire -->
+            </div>
+            <div class="newsletter-signup">
+                <p class="newsletter-title">Reçois ta météo énergétique chaque lundi.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ton email..." aria-label="Adresse email pour la newsletter">
+                    <button type="submit" class="cta-button small-button">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+ style.css 
+css
+/* Variables CSS */
+:root {
+    --bg-dark-deep: #121212;
+    --bg-cosmic-purple: #2E1A47;
+    --accent-gold: #D4AF37;
+    --text-light: #F8F9FA;
+    --text-dark-contrast: #e0e0e0; /* Slightly darker than light for readability on some backgrounds */
+    --font-title: 'Cinzel', serif;
+    --font-body: 'Montserrat', sans-serif;
+    --glow-color: var(--accent-gold);
+}
+
+/* Global Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-light);
+    background-color: var(--bg-dark-deep);
+    line-height: 1.6;
+    overflow-x: hidden; /* Prevent horizontal scroll from stardust */
+    position: relative; /* Needed for parallax background */
+}
+
+/* Stardust Container - for JS controlled particles */
+.stardust-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1; /* Behind other content */
+    background: radial-gradient(circle at top left, rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+                radial-gradient(circle at bottom right, rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+                radial-gradient(circle at 30% 70%, rgba(212, 175, 55, 0.07) 1.5px, transparent 1.5px);
+    background-size: 800px 800px, 1200px 1200px, 600px 600px;
+    animation: stardust-move 300s linear infinite; /* Slow movement */
+}
+
+@keyframes stardust-move {
+    from { background-position: 0 0; }
+    to { background-position: 10000px 10000px; }
+}
+
+
+/* Typography */
+h1, h2, h3 {
+    font-family: var(--font-title);
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    letter-spacing: 0.1em;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+h3 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+}
+
+p {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--accent-gold);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--text-light);
+}
+
+/* Layout & Sections */
+.content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 80px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.dark-bg-alt {
+    background-color: var(--bg-cosmic-purple);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.section-description {
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: var(--text-dark-contrast);
+}
+
+/* Glow Effect */
+.glow-effect {
+    box-shadow: 0 0 15px 5px rgba(212, 175, 55, 0.2), 0 0 25px 10px rgba(212, 175, 55, 0.1);
+    transition: all 0.3s ease;
+}
+
+.glow-effect:hover {
+    box-shadow: 0 0 25px 8px rgba(212, 175, 55, 0.4), 0 0 40px 15px rgba(212, 175, 55, 0.2);
+}
+
+/* CTA Buttons */
+.cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.05em;
+    border: 2px solid var(--accent-gold);
+}
+
+.cta-button.primary {
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+.cta-button.primary:hover {
+    background-color: var(--text-light);
+    color: var(--bg-dark-deep);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.8);
+    transform: translateY(-2px);
+}
+
+.cta-button.secondary {
+    background-color: transparent;
+    color: var(--accent-gold);
+    border: 2px solid var(--accent-gold);
+}
+
+.cta-button.secondary:hover {
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+    transform: translateY(-2px);
+}
+
+.cta-buttons {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cta-button.small-button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+
+/* Hero Header */
+.hero-header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.video-background video {
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover; /* Ensures video covers the entire area */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.4); /* Overlay for readability */
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 900px;
+}
+
+.hero-content .subtitle {
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--text-dark-contrast);
+    margin-top: 1rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Preuve du Concept */
+#proof-concept {
+    background-color: var(--bg-dark-deep);
+}
+
+.card-magnifier-container {
+    position: relative;
+    display: inline-block; /* To contain the image and loupe */
+    margin: 4rem auto;
+    border: 3px solid var(--accent-gold);
+    border-radius: 10px;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    overflow: hidden; /* Hide parts of loupe outside */
+}
+
+.card-image {
+    max-width: 350px; /* Adjust as needed */
+    height: auto;
+    display: block; /* Remove extra space below image */
+    border-radius: 5px;
+}
+
+.magnifier-loupe {
+    position: absolute;
+    border: 2px solid var(--accent-gold);
+    border-radius: 50%;
+    width: 150px; /* Size of the loupe */
+    height: 150px;
+    cursor: none;
+    pointer-events: none; /* Allows mouse events to pass through to the card */
+    background-color: rgba(212, 175, 55, 0.1);
+    transform: scale(0.9);
+    opacity: 0;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 0 20px 5px rgba(212, 175, 55, 0.4);
+}
+
+.card-magnifier-container:hover .magnifier-loupe {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.card-details {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 1px solid var(--accent-gold);
+    border-radius: 8px;
+    padding: 15px 20px;
+    min-width: 80%;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    z-index: 10;
+}
+
+.card-magnifier-container:hover .card-details {
+    opacity: 1;
+    visibility: visible;
+}
+
+.card-details .detail-label {
+    font-family: var(--font-title);
+    font-size: 0.9rem;
+    color: var(--accent-gold);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.card-details .detail-value {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: var(--text-dark-contrast);
+}
+.card-details .detail-value.positive { color: #8bc34a; /* Greenish for positive */ }
+.card-details .detail-value.negative { color: #f44336; /* Reddish for negative */ }
+
+.explanation-text {
+    font-size: 1rem;
+    margin-top: 1rem;
+    color: rgba(248, 249, 250, 0.7);
+}
+
+/* Jeu Virtuel */
+.virtual-game-module {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 40px;
+    margin: 4rem auto;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--accent-gold);
+    position: relative;
+}
+
+.card-deck {
+    width: 200px;
+    height: 300px;
+    perspective: 1000px;
+    margin-bottom: 2rem;
+}
+
+.card-back {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.8s ease-in-out;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    border: 2px solid var(--accent-gold);
+}
+
+.card-back.flipped {
+    transform: rotateY(180deg);
+}
+
+.game-result {
+    font-size: 1.5rem;
+    font-family: var(--font-title);
+    color: var(--text-light);
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    min-height: 50px;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.game-call-to-action {
+    font-size: 1.1rem;
+    color: var(--text-dark-contrast);
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Offre Box */
+.pricing-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 4rem;
+}
+
+.pricing-plan {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--accent-gold);
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pricing-plan h3 {
+    margin-top: 0;
+    color: var(--accent-gold);
+    font-size: 2rem;
+}
+
+.pricing-plan .duration {
+    font-size: 1.1rem;
+    color: var(--text-dark-contrast);
+    margin-bottom: 1rem;
+}
+
+.box-image-container {
+    width: 100%;
+    height: 200px; /* Fixed height for consistent image display */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    overflow: hidden; /* Hide parts of images if they exceed */
+}
+
+.box-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Ensure image fits without cropping */
+    border-radius: 5px;
+}
+
+.features-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 2rem;
+    flex-grow: 1; /* Pushes button to bottom */
+}
+
+.features-list li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: var(--text-dark-contrast);
+    position: relative;
+    padding-left: 25px;
+}
+
+.features-list li::before {
+    content: '★'; /* Star icon */
+    color: var(--accent-gold);
+    position: absolute;
+    left: 0;
+    font-size: 0.9em;
+    line-height: 1;
+}
+
+.pricing-plan .price {
+    font-family: var(--font-title);
+    font-size: 2.2rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+.pricing-plan .cta-button {
+    width: 80%;
+    margin-top: auto; /* Pushes button to the bottom */
+}
+
+.ribbon {
+    position: absolute;
+    top: 20px;
+    right: -10px;
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    padding: 5px 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transform: rotate(45deg);
+    transform-origin: 100% 0%;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+/* Méthode Pédagogique */
+.timeline {
+    position: relative;
+    padding: 50px 0;
+    margin-top: 4rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background-color: var(--accent-gold);
+    transform: translateX(-50%);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--accent-gold);
+    border-radius: 10px;
+    padding: 20px 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+
+.timeline-item:nth-child(even) {
+    flex-direction: row-reverse; /* Alternate sides for items */
+}
+
+.timeline-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--accent-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-title);
+    font-size: 1.8rem;
+    color: var(--bg-dark-deep);
+    z-index: 2;
+    flex-shrink: 0;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.7);
+    margin: 0 20px; /* Space between icon and content */
+}
+
+.timeline-item:nth-child(odd) .timeline-icon { margin-left: -50px; } /* Pull left for odd items */
+.timeline-item:nth-child(even) .timeline-icon { margin-right: -50px; } /* Pull right for even items */
+
+.timeline-content {
+    text-align: left;
+    flex-grow: 1;
+}
+
+.timeline-content h3 {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: var(--accent-gold);
+}
+
+.timeline-content p {
+    font-size: 1rem;
+    color: var(--text-dark-contrast);
+    margin-bottom: 0;
+}
+
+.timeline-end .timeline-icon {
+    font-size: 2.2rem;
+    padding-bottom: 5px; /* Adjust for "..." */
+}
+
+/* Footer */
+.footer {
+    background-color: var(--bg-dark-deep);
+    color: var(--text-dark-contrast);
+    padding: 60px 0 30px;
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    align-items: start;
+    text-align: left;
+}
+
+.footer-brand {
+    text-align: center;
+}
+
+.footer-logo {
+    max-width: 150px;
+    margin-bottom: 20px;
+}
+
+.footer-nav, .footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-nav a, .footer-social a {
+    color: var(--text-dark-contrast);
+    font-size: 1rem;
+}
+
+.footer-nav a:hover, .footer-social a:hover {
+    color: var(--accent-gold);
+}
+
+.newsletter-signup {
+    text-align: center;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.newsletter-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--text-light);
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid var(--accent-gold);
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--text-light);
+    font-family: var(--font-body);
+}
+
+.newsletter-form input::placeholder {
+    color: rgba(248, 249, 250, 0.6);
+}
+
+.newsletter-form button {
+    white-space: nowrap;
+    border: none;
+    background-color: var(--accent-gold);
+    color: var(--bg-dark-deep);
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.newsletter-form button:hover {
+    background-color: var(--text-light);
+    color: var(--bg-dark-deep);
+}
+
+/* Sticky Mobile Button */
+.sticky-button {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 40px); /* Full width minus padding */
+    max-width: 400px;
+    z-index: 1000;
+    padding: 15px 20px;
+    font-size: 1.2rem;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.7);
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1024px) {
+    h1 { font-size: 2.8rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.5rem; }
+
+    .hero-content {
+        padding: 30px;
+    }
+
+    .pricing-table {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .timeline-item {
+        max-width: 90%;
+        padding: 15px 20px;
+        margin-bottom: 40px;
+    }
+    .timeline::before {
+        left: 20px; /* Move timeline line to left for smaller screens */
+        transform: translateX(0);
+    }
+    .timeline-item, .timeline-item:nth-child(even) {
+        flex-direction: row; /* All items aligned left */
+        margin-left: 20px; /* Align with line */
+        text-align: left;
+    }
+    .timeline-item .timeline-icon {
+        margin: 0 20px 0 -50px; /* Adjust icon position */
+    }
+    .timeline-item:nth-child(even) .timeline-icon {
+         margin: 0 20px 0 -50px;
+    }
+    .timeline-content {
+        text-align: left;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-nav, .footer-social, .newsletter-signup {
+        align-items: center;
+    }
+    .footer-brand {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.8rem; }
+    p { font-size: 1rem; }
+    .section-description { font-size: 1.05rem; }
+
+    .cta-button {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+    .cta-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+    .hero-content .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .card-magnifier-container {
+        max-width: 90%;
+        margin: 3rem auto;
+    }
+    .card-image {
+        max-width: 280px;
+    }
+    .magnifier-loupe {
+        width: 120px;
+        height: 120px;
+    }
+    .card-details {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    .card-details .detail-label {
+        font-size: 0.8rem;
+    }
+    .card-details .detail-value {
+        font-size: 0.9rem;
+    }
+
+    .virtual-game-module {
+        padding: 30px;
+        max-width: 90%;
+    }
+    .card-deck {
+        width: 180px;
+        height: 270px;
+    }
+    .game-result {
+        font-size: 1.3rem;
+    }
+
+    .pricing-plan {
+        padding: 25px;
+    }
+    .pricing-plan h3 {
+        font-size: 1.8rem;
+    }
+    .pricing-plan .price {
+        font-size: 2rem;
+    }
+
+    .timeline-item {
+        max-width: 100%;
+        padding: 15px;
+    }
+    .timeline-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+        margin: 0 15px 0 -40px; /* Adjust for smaller icon */
+    }
+    .timeline-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .footer-grid {
+        padding: 0 15px;
+    }
+    .footer-nav a, .footer-social a {
+        font-size: 0.9rem;
+    }
+    .newsletter-form {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .newsletter-form input, .newsletter-form button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.6rem; }
+    h3 { font-size: 1.3rem; }
+    .hero-content .subtitle { font-size: 1rem; }
+
+    .cta-button {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+
+    .card-image {
+        max-width: 250px;
+    }
+
+    .magnifier-loupe {
+        width: 100px;
+        height: 100px;
+    }
+
+    .sticky-button {
+        font-size: 1.1rem;
+        padding: 12px 15px;
+    }
+}
+
+ script.js 
+javascript
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Effet de poussière d'étoiles avec parallaxe (simple via CSS background-position)
+    // Le stardust est majoritairement géré par le CSS. Ce JS pourrait l'améliorer avec un parallaxe plus dynamique
+    const stardustContainer = document.querySelector('.stardust-container');
+    if (stardustContainer) {
+        window.addEventListener('scroll', () => {
+            // Un effet simple de parallax sur le background global du conteneur stardust
+            // Plus le défilement est important, plus la position du background change lentement
+            const scrollPosition = window.scrollY;
+            stardustContainer.style.backgroundPositionY = -scrollPosition * 0.1 + 'px';
+            stardustContainer.style.backgroundPositionX = -scrollPosition * 0.05 + 'px';
+        });
+    }
+
+    // 2. Interactivité de la loupe dans la section "Preuve du Concept"
+    const empressCard = document.getElementById('empress-card');
+    const magnifierLoupe = document.getElementById('magnifier-loupe');
+    const cardDetails = document.getElementById('card-details');
+
+    if (empressCard && magnifierLoupe && cardDetails) {
+        empressCard.addEventListener('mouseenter', () => {
+            magnifierLoupe.style.opacity = '1';
+            magnifierLoupe.style.transform = 'scale(1)';
+            cardDetails.style.opacity = '1';
+            cardDetails.style.visibility = 'visible';
+        });
+
+        empressCard.addEventListener('mousemove', (e) => {
+            // Positionne la loupe au centre du curseur
+            let x = e.clientX - empressCard.getBoundingClientRect().left;
+            let y = e.clientY - empressCard.getBoundingClientRect().top;
+
+            magnifierLoupe.style.left = x + 'px';
+            magnifierLoupe.style.top = y + 'px';
+
+            // Pour simuler le "zoom" réel dans la loupe, on aurait besoin de l'image de la carte
+            // comme background de la loupe, et de la déplacer en sens inverse du curseur
+            // Exemple simple:
+            // let bgPosX = -x * 0.5 + (magnifierLoupe.offsetWidth / 2); // Ajustez le facteur de zoom
+            // let bgPosY = -y * 0.5 + (magnifierLoupe.offsetHeight / 2);
+            // magnifierLoupe.style.backgroundPosition = `${bgPosX}px ${bgPosY}px`;
+            // magnifierLoupe.style.backgroundImage = `url(${empressCard.src})`;
+            // magnifierLoupe.style.backgroundSize = `${empressCard.offsetWidth * 1.5}px ${empressCard.offsetHeight * 1.5}px`;
+        });
+
+        empressCard.addEventListener('mouseleave', () => {
+            magnifierLoupe.style.opacity = '0';
+            magnifierLoupe.style.transform = 'scale(0.9)';
+            cardDetails.style.opacity = '0';
+            cardDetails.style.visibility = 'hidden';
+        });
+    }
+
+    // 3. Simulation du jeu virtuel de tirage de carte
+    const gameCard = document.getElementById('game-card');
+    const drawCardBtn = document.getElementById('draw-card-btn');
+    const gameResult = document.getElementById('game-result');
+    const gameCtaMessage = document.getElementById('game-cta-message');
+
+    if (gameCard && drawCardBtn && gameResult && gameCtaMessage) {
+        const cardReadings = [
+            "Une opportunité inattendue se présentera bientôt. Soyez attentif.",
+            "L'heure est à la réflexion intérieure. Trouvez votre clarté.",
+            "Une période de croissance personnelle est à l'horizon. Accueillez le changement.",
+            "La collaboration vous apportera le succès. Tendez la main.",
+            "N'ayez pas peur de prendre des risques calculés. Votre audace sera récompensée.",
+            "L'équilibre est la clé. Trouvez l'harmonie dans votre vie.",
+            "Libérez-vous de ce qui ne vous sert plus. Un nouveau départ vous attend.",
+            "Votre intuition est forte. Fiez-vous à votre voix intérieure.",
+            "Célébrez vos petites victoires. Elles mènent aux grandes réussites."
+        ];
+
+        drawCardBtn.addEventListener('click', () => {
+            if (gameCard.classList.contains('flipped')) {
+                // Reset card if already flipped
+                gameCard.classList.remove('flipped');
+                gameResult.classList.add('hidden');
+                gameCtaMessage.classList.add('hidden');
+                drawCardBtn.textContent = 'TIRER MA CARTE DU JOUR';
+                // Small delay to allow reset to be visible before re-flip if clicked quickly
+                setTimeout(() => {
+                    drawCardBtn.disabled = false;
+                }, 500);
+                return;
+            }
+
+            drawCardBtn.disabled = true;
+            gameCard.classList.add('flipped');
+            gameResult.classList.add('hidden'); // Ensure it's hidden before showing new result
+            gameCtaMessage.classList.add('hidden');
+
+            setTimeout(() => {
+                const randomIndex = Math.floor(Math.random() * cardReadings.length);
+                gameResult.textContent = cardReadings[randomIndex];
+                gameResult.classList.remove('hidden');
+                gameCtaMessage.classList.remove('hidden');
+                // Potential: change gameCard.src to a random "drawn" card image
+                // gameCard.src = `assets/drawn-card-${randomIndex + 1}.png`;
+                drawCardBtn.textContent = 'TIRER UNE AUTRE CARTE';
+                drawCardBtn.disabled = false;
+            }, 800); // Durée de l'animation de flip
+        });
+    }
+
+    // 4. Bouton "sticky" pour mobile
+    const mobileSubscribeBtn = document.getElementById('mobile-subscribe-btn');
+    const heroHeader = document.getElementById('hero-header');
+
+    if (mobileSubscribeBtn && heroHeader) {
+        const heroHeight = heroHeader.offsetHeight;
+
+        const checkStickyButton = () => {
+            if (window.innerWidth <= 768) { // Activer seulement sur mobile (définition CSS)
+                if (window.scrollY > heroHeight / 2) { // Apparaît après avoir scrollé un peu la section hero
+                    mobileSubscribeBtn.classList.remove('hidden');
+                } else {
+                    mobileSubscribeBtn.classList.add('hidden');
+                }
+            } else {
+                mobileSubscribeBtn.classList.add('hidden'); // Cacher sur desktop
+            }
+        };
+
+        window.addEventListener('scroll', checkStickyButton);
+        window.addEventListener('resize', checkStickyButton); // Gérer les changements de taille d'écran
+        checkStickyButton(); // Appel initial au chargement
+    }
+
+    // Placeholder for more complex 3D game if needed
+    console.log("Pour un jeu 3D simulé plus complexe, une bibliothèque comme Three.js ou Babylon.js serait nécessaire.");
+});
+
+
+Le mer. 4 févr. 2026, 00:23, Création Mystère <creationmystere8@gmail.com> a écrit :
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRÉATION - Ne devinez plus votre avenir. Créez-le.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stardust-container"></div> <!-- Conteneur pour l'effet de poussière d'étoiles -->
+
+    <main>
+        <!-- A. Hero Header (Accroche) -->
+        <section id="hero-header" class="hero-header section-padding">
+            <div class="video-background">
+                <video autoplay muted loop playsinline src="assets/video-box-opening.mp4">
+                    Votre navigateur ne supporte pas les vidéos HTML5.
+                </video>
+            </div>
+            <div class="hero-content content-container">
+                <h1>Ne devinez plus votre avenir. Créez-le.</h1>
+                <p class="subtitle">La première Box d'apprentissage des arts divinatoires. Simple. Structurée. Sans charlatanisme.</p>
+                <div class="cta-buttons">
+                    <a href="#offre-box" class="cta-button primary">COMMENCER MON ÉVEIL</a>
+                    <a href="#jeu-virtuel" class="cta-button secondary">TIRER UNE CARTE GRATUITE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- B. Section "Preuve du Concept" (Zoom sur une carte) -->
+        <section id="proof-concept" class="section-padding">
+            <div class="content-container text-center">
+                <h2 class="section-title">Fini le par cœur. Fini le flou.</h2>
+                <p class="section-description">Tout est écrit sur la carte. Vous savez lire ? Vous savez tirer les cartes.</p>
+                <div class="card-magnifier-container glow-effect">
+                    <img src="assets/card-empress.png" alt="Carte de L'Impératrice" id="empress-card" class="card-image">
+                    <div class="magnifier-loupe" id="magnifier-loupe"></div>
+                    <div class="card-details" id="card-details">
+                        <p class="detail-label">MOT-CLÉ POSITIF</p>
+                        <p class="detail-value positive">Créativité, Abondance, Fertilité, Maternité, Prospérité</p>
+                        <p class="detail-label">MOT-CLÉ NÉGATIF</p>
+                        <p class="detail-value negative">Stagnation, Inaction, Dépendance, Stérilité, Doute</p>
+                    </div>
+                </div>
+                <p class="explanation-text">Survolez la carte pour révéler ses secrets.</p>
+            </div>
+        </section>
+
+        <!-- C. Jeu Virtuel (Appât) -->
+        <section id="jeu-virtuel" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Testez la magie maintenant.</h2>
+                <p class="section-description">Un aperçu de la clarté que vous apportera la Box CRÉATION.</p>
+                <div class="virtual-game-module glow-effect">
+                    <div class="card-deck">
+                        <img src="assets/card-back.png" alt="Dos de carte" class="card-back" id="game-card">
+                    </div>
+                    <p id="game-result" class="game-result hidden"></p>
+                    <button id="draw-card-btn" class="cta-button primary">TIRER MA CARTE DU JOUR</button>
+                    <p class="game-call-to-action hidden" id="game-cta-message">
+                        Vous avez aimé cette clarté ? Recevez ce jeu chez vous le mois prochain.
+                        <a href="#offre-box" class="cta-button small-button">Découvrir les offres</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- D. Offre Box (Abonnement) -->
+        <section id="offre-box" class="section-padding">
+            <div class="content-container">
+                <h2 class="section-title text-center">Nos Offres d'Abonnement</h2>
+                <p class="section-description text-center">Choisissez votre chemin vers l'éveil.</p>
+                <div class="pricing-table">
+                    <div class="pricing-plan glow-effect">
+                        <h3>Découverte</h3>
+                        <p class="duration">1 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-discovery.png" alt="Box Découverte" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Accès au Tarot de la Création (bases)</li>
+                            <li>Guide d'initiation complet</li>
+                            <li>Accès à la communauté en ligne</li>
+                        </ul>
+                        <span class="price">39€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan popular glow-effect">
+                        <span class="ribbon">Populaire</span>
+                        <h3>Initié</h3>
+                        <p class="duration">3 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-initiate.png" alt="Box Initié" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Découverte</li>
+                            <li>Module "Le Pendule" (connexion)</li>
+                            <li>Un accessoire surprise chaque mois</li>
+                            <li>Économisez 10%</li>
+                        </ul>
+                        <span class="price">35€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan glow-effect">
+                        <h3>Maître</h3>
+                        <p class="duration">6 mois + Cadeau bonus</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-master.png" alt="Box Maître" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Initié</li>
+                            <li>Module "Les Cristaux" (énergie)</li>
+                            <li>Cadeau de bienvenue exclusif</li>
+                            <li>Économisez 15%</li>
+                        </ul>
+                        <span class="price">33€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- E. Méthode Pédagogique (Parcours) -->
+        <section id="pedagogie" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Une école de magie à domicile. Pas à pas.</h2>
+                <p class="section-description">Votre parcours structuré pour maîtriser les arts divinatoires.</p>
+                <div class="timeline">
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">1</div>
+                        <div class="timeline-content">
+                            <h3>Mois 1 : Le Tarot de la Création</h3>
+                            <p>(Bases & Intuition)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">2</div>
+                        <div class="timeline-content">
+                            <h3>Mois 2 : Le Pendule</h3>
+                            <p>(Connexion au corps)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">3</div>
+                        <div class="timeline-content">
+                            <h3>Mois 3 : Les Cristaux</h3>
+                            <p>(Énergie & Protection)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-end glow-effect">
+                        <div class="timeline-icon">...</div>
+                        <div class="timeline-content">
+                            <h3>Et bien plus encore !</h3>
+                            <p>Chaque mois, de nouvelles découvertes pour votre développement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky button for mobile -->
+    <a href="#offre-box" id="mobile-subscribe-btn" class="cta-button sticky-button hidden">S'abonner maintenant</a>
+
+    <!-- F. Pied de page (Footer) -->
+    <footer class="footer">
+        <div class="content-container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo-creation.png" alt="Logo CRÉATION" class="footer-logo">
+                <p>&copy; 2026 CRÉATION. Tous droits réservés.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#">Mon Compte</a>
+                <a href="#">CGV</a>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <p>Suivez-nous :</p>
+                <a href="https://instagram.com/creation" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <!-- Ajoutez d'autres liens sociaux si nécessaire -->
+            </div>
+            <div class="newsletter-signup">
+                <p class="newsletter-title">Reçois ta météo énergétique chaque lundi.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ton email..." aria-label="Adresse email pour la newsletter">
+                    <button type="submit" class="cta-button small-button">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+
+Le mer. 4 févr. 2026, 00:23, Création Mystère <creationmystere8@gmail.com> a écrit :
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRÉATION - Ne devinez plus votre avenir. Créez-le.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stardust-container"></div> <!-- Conteneur pour l'effet de poussière d'étoiles -->
+
+    <main>
+        <!-- A. Hero Header (Accroche) -->
+        <section id="hero-header" class="hero-header section-padding">
+            <div class="video-background">
+                <video autoplay muted loop playsinline src="assets/video-box-opening.mp4">
+                    Votre navigateur ne supporte pas les vidéos HTML5.
+                </video>
+            </div>
+            <div class="hero-content content-container">
+                <h1>Ne devinez plus votre avenir. Créez-le.</h1>
+                <p class="subtitle">La première Box d'apprentissage des arts divinatoires. Simple. Structurée. Sans charlatanisme.</p>
+                <div class="cta-buttons">
+                    <a href="#offre-box" class="cta-button primary">COMMENCER MON ÉVEIL</a>
+                    <a href="#jeu-virtuel" class="cta-button secondary">TIRER UNE CARTE GRATUITE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- B. Section "Preuve du Concept" (Zoom sur une carte) -->
+        <section id="proof-concept" class="section-padding">
+            <div class="content-container text-center">
+                <h2 class="section-title">Fini le par cœur. Fini le flou.</h2>
+                <p class="section-description">Tout est écrit sur la carte. Vous savez lire ? Vous savez tirer les cartes.</p>
+                <div class="card-magnifier-container glow-effect">
+                    <img src="assets/card-empress.png" alt="Carte de L'Impératrice" id="empress-card" class="card-image">
+                    <div class="magnifier-loupe" id="magnifier-loupe"></div>
+                    <div class="card-details" id="card-details">
+                        <p class="detail-label">MOT-CLÉ POSITIF</p>
+                        <p class="detail-value positive">Créativité, Abondance, Fertilité, Maternité, Prospérité</p>
+                        <p class="detail-label">MOT-CLÉ NÉGATIF</p>
+                        <p class="detail-value negative">Stagnation, Inaction, Dépendance, Stérilité, Doute</p>
+                    </div>
+                </div>
+                <p class="explanation-text">Survolez la carte pour révéler ses secrets.</p>
+            </div>
+        </section>
+
+        <!-- C. Jeu Virtuel (Appât) -->
+        <section id="jeu-virtuel" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Testez la magie maintenant.</h2>
+                <p class="section-description">Un aperçu de la clarté que vous apportera la Box CRÉATION.</p>
+                <div class="virtual-game-module glow-effect">
+                    <div class="card-deck">
+                        <img src="assets/card-back.png" alt="Dos de carte" class="card-back" id="game-card">
+                    </div>
+                    <p id="game-result" class="game-result hidden"></p>
+                    <button id="draw-card-btn" class="cta-button primary">TIRER MA CARTE DU JOUR</button>
+                    <p class="game-call-to-action hidden" id="game-cta-message">
+                        Vous avez aimé cette clarté ? Recevez ce jeu chez vous le mois prochain.
+                        <a href="#offre-box" class="cta-button small-button">Découvrir les offres</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- D. Offre Box (Abonnement) -->
+        <section id="offre-box" class="section-padding">
+            <div class="content-container">
+                <h2 class="section-title text-center">Nos Offres d'Abonnement</h2>
+                <p class="section-description text-center">Choisissez votre chemin vers l'éveil.</p>
+                <div class="pricing-table">
+                    <div class="pricing-plan glow-effect">
+                        <h3>Découverte</h3>
+                        <p class="duration">1 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-discovery.png" alt="Box Découverte" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Accès au Tarot de la Création (bases)</li>
+                            <li>Guide d'initiation complet</li>
+                            <li>Accès à la communauté en ligne</li>
+                        </ul>
+                        <span class="price">39€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan popular glow-effect">
+                        <span class="ribbon">Populaire</span>
+                        <h3>Initié</h3>
+                        <p class="duration">3 mois</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-initiate.png" alt="Box Initié" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Découverte</li>
+                            <li>Module "Le Pendule" (connexion)</li>
+                            <li>Un accessoire surprise chaque mois</li>
+                            <li>Économisez 10%</li>
+                        </ul>
+                        <span class="price">35€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+
+                    <div class="pricing-plan glow-effect">
+                        <h3>Maître</h3>
+                        <p class="duration">6 mois + Cadeau bonus</p>
+                        <div class="box-image-container">
+                            <img src="assets/box-master.png" alt="Box Maître" class="box-image">
+                        </div>
+                        <ul class="features-list">
+                            <li>Contenu Initié</li>
+                            <li>Module "Les Cristaux" (énergie)</li>
+                            <li>Cadeau de bienvenue exclusif</li>
+                            <li>Économisez 15%</li>
+                        </ul>
+                        <span class="price">33€ / mois</span>
+                        <a href="#" class="cta-button primary">Choisir</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- E. Méthode Pédagogique (Parcours) -->
+        <section id="pedagogie" class="section-padding dark-bg-alt">
+            <div class="content-container text-center">
+                <h2 class="section-title">Une école de magie à domicile. Pas à pas.</h2>
+                <p class="section-description">Votre parcours structuré pour maîtriser les arts divinatoires.</p>
+                <div class="timeline">
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">1</div>
+                        <div class="timeline-content">
+                            <h3>Mois 1 : Le Tarot de la Création</h3>
+                            <p>(Bases & Intuition)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">2</div>
+                        <div class="timeline-content">
+                            <h3>Mois 2 : Le Pendule</h3>
+                            <p>(Connexion au corps)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glow-effect">
+                        <div class="timeline-icon">3</div>
+                        <div class="timeline-content">
+                            <h3>Mois 3 : Les Cristaux</h3>
+                            <p>(Énergie & Protection)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-end glow-effect">
+                        <div class="timeline-icon">...</div>
+                        <div class="timeline-content">
+                            <h3>Et bien plus encore !</h3>
+                            <p>Chaque mois, de nouvelles découvertes pour votre développement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky button for mobile -->
+    <a href="#offre-box" id="mobile-subscribe-btn" class="cta-button sticky-button hidden">S'abonner maintenant</a>
+
+    <!-- F. Pied de page (Footer) -->
+    <footer class="footer">
+        <div class="content-container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo-creation.png" alt="Logo CRÉATION" class="footer-logo">
+                <p>&copy; 2026 CRÉATION. Tous droits réservés.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#">Mon Compte</a>
+                <a href="#">CGV</a>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <p>Suivez-nous :</p>
+                <a href="https://instagram.com/creation" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <!-- Ajoutez d'autres liens sociaux si nécessaire -->
+            </div>
+            <div class="newsletter-signup">
+                <p class="newsletter-title">Reçois ta météo énergétique chaque lundi.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ton email..." aria-label="Adresse email pour la newsletter">
+                    <button type="submit" class="cta-button small-button">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
